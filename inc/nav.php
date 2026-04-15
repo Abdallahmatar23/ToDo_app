@@ -1,7 +1,7 @@
 <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
     <div class="container">
-        <a class="navbar-brand d-flex align-items-center" href="#">
-            <img src="../assets/logo.png" alt="Eraasoft" width="40" height="32">
+        <a class="navbar-brand d-flex align-items-center" href="index.php?page=home">
+            <img src="./assets/logo.png" alt="Eraasoft" width="40" height="32">
             Eraasoft
         </a>
 
@@ -12,14 +12,14 @@
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav me-auto">
                 <li class="nav-item">
-                    <a class="nav-link active" href="#">
+                    <a class="nav-link active" href="index.php?page=home">
                         <i class="fas fa-home me-2"></i>Dashboard
                     </a>
                 </li>
             </ul>
 
             <div class="d-flex">
-                <a href="create_task.html" class="btn btn-primary">
+                <a href="index.php?page=create-task" class="btn btn-primary">
                     <i class="fas fa-plus me-2"></i>Create Task
                 </a>
             </div>

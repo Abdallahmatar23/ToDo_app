@@ -1,26 +1,15 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Update Task - Eraasoft</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/update_task.css">
-</head>
-<body>
+
   <!-- Navbar -->
 
 
   <!-- Page Header -->
-  <div class="page-header">
-    <div class="container">
-      <h1 class="mb-0">
-        <i class="fas fa-edit me-3"></i>Update Task
-      </h1>
-      <p class="mb-0 mt-2 opacity-75">Modify your existing task details and keep everything up to date</p>
-    </div>
-  </div>
+  <?php
+  // $pageTitle = 'Update Task - Eraasoft';
+  // $sheetPath = './assets/update_task.css';
+  // $icon = "fas fa-edit me-3";
+  // $title = "Update Task";
+  // $description = "Modify your existing task details and keep everything up to date";
+  ?>
 
   <!-- Main Content -->
   <div class="container main-content">
@@ -71,8 +60,7 @@
             name="title"
             placeholder="Enter a clear and descriptive task..."
             maxlength="255"
-            value="Complete project documentation"
-          />
+            value="Complete project documentation" />
           <input type="hidden" name="task_id" value="1">
           <div class="form-text">
             <i class="fas fa-info-circle me-1"></i>
@@ -105,9 +93,3 @@
   </div>
 
   <!-- Footer -->
-
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-
-</body>
-</html>
