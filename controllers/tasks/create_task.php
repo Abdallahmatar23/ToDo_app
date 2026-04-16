@@ -1,20 +1,23 @@
 <?php
 
-if($_SERVER['REQUEST_METHOD'] == "POST"){
+if ($_SERVER['REQUEST_METHOD'] == "POST") {
 
-    $title = $_POST['title'];
-    $priority = $_POST['priority'];
+    $title = sanitizeFields($_POST['title']);
+    $priority =  sanitizeFields($_POST['priority']);
 }
+
+// var_dump($title,$priority);
+// die;
 
 $errors = validateTask($title , $priority);
 
-if($error !== true ){
-    setMessage("danger" , $error)
-    header("Location : index.php?page=create-task");
+if ($errors !== true) {
+    setMessage("danger", $errors);
+    header("Location: index.php?page=create-task");
     exit;
 }
-    if (createProduct($title, $priority)) {
-        setMessage("success", "Task added successfully");
-        header("Location: index.php?page=create-task");
-        exit;
-    }
+if (saveTask($title, $priority)) {
+    setMessage("success", "Task added successfully");
+    header("Location: index.php?page=home");
+    exit;
+}

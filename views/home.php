@@ -61,11 +61,11 @@ $result = mysqli_query($conn, $sql);
                                 </small>
                             </td>
                             <td>
-                                <a href="index.php?page=edit-task" class="btn btn-sm btn-warning action-btn">
+                                <a href="index.php?page=edit-task&id=<?= $row['id'] ?>" class="btn btn-sm btn-warning action-btn">
                                     <i class="fas fa-edit me-1"></i>Edit
                                 </a>
                                 <form class="d-inline" action="index.php?page=delete-task-controller" method="post">
-                                    <input type="hidden" name="task_id" value="1">
+                                    <input type="hidden" name="task_id" value="<?= $row['id'] ?>">
                                     <button type="submit" class="btn btn-sm btn-danger action-btn">
                                         <i class="fas fa-trash me-1"></i>Delete
                                     </button>

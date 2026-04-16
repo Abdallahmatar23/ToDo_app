@@ -1,6 +1,7 @@
 <?php
+session_start();
 // Prevent Unauthorized Access
-define("APP",true);
+define("APP", true);
 
 // includes
 include_once "core/functions.php";
@@ -40,8 +41,8 @@ switch ($page) {
   case "maintenance":
     include  "./views/maintenance.php";
     exit;
-    case "create-task-controller":
-      include "./controllers/tasks/create_task.php";
+  case "create-task-controller":
+    include "./controllers/tasks/create_task.php";
     exit;
   case "edit-task-controller":
     include  "./controllers/tasks/update_task.php";
@@ -49,13 +50,13 @@ switch ($page) {
   case "delete-task-controller":
     include  "./controllers/tasks/delete_task.php";
     exit;
-    case "store-task-controller":
-      include  "./controllers/tasks/store_task.php";
-      exit;
-      default:
-      $view = "./views/404.php";
-      $pageTitle = "404";
-      $icon = "fas fa-exclamation-triangle";
+  case "store-task-controller":
+    include  "./controllers/tasks/store_task.php";
+    exit;
+  default:
+    $view = "./views/404.php";
+    $pageTitle = "404";
+    $icon = "fas fa-exclamation-triangle";
     $title = "Page Not Found";
     $description = "Invalid route";
     exit;
@@ -64,5 +65,6 @@ switch ($page) {
 // var_dump($pageTitle);
 include "./inc/nav.php";
 include "./inc/header.php";
+showMessage();
 include "$view";
 include "./inc/footer.php";

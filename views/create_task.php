@@ -40,7 +40,7 @@ if(!defined("APP")){
       <p class="text-muted">Fill in the details below to create a new task</p>
     </div>
 
-    <form action="#" method="post">
+    <form action="index.php?page=create-task-controller" method="POST">
       <div class="mb-4">
         <label for="taskInput" class="form-label">
           <i class="fas fa-tasks me-2"></i>Task Description
