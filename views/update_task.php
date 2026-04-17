@@ -14,9 +14,9 @@
 <?php
 $id = $_GET['id'] ?? null;
 $task = getTask($id) ?? [];
-if(!$task){
-  die("Task not found");
-}
+// if(!$task){
+//   die("Task not found");
+// }
 // print_r($task);
 // var_dump($task['priority'],$task['title']);
 // die;
